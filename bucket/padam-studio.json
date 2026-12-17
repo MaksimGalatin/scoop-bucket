@@ -1,5 +1,5 @@
 {
-    "version": "0.9.5",
+    "version": "0.9.6",
     "description": "PADAM NOCTURNE Studio — local sovereign AI agent memory and 4-ring Agentic Shield security desktop app + MCP server.",
     "homepage": "https://aifa.works/shield",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MaksimGalatin/padam-nocturne/releases/download/v0.9.5/PADAM-Studio-Setup-0.9.5.exe",
-            "hash": "d6f01bd576733dc20bb382d88a9f10cce0bc0b857f7295b5bb0458e08a9a7134"
+            "url": "https://github.com/MaksimGalatin/padam-nocturne/releases/download/v0.9.6/PADAM-Studio-Setup-0.9.6.exe",
+            "hash": "9ad0689770cf9efc280ef472b63ff58205a7ec7f83b6b6977359b69a3b932ea1"
         }
     },
     "installer": {
