@@ -1,6 +1,6 @@
 # CODE Eternal Scoop Bucket
 
-Official Windows Scoop bucket for **PADAM Studio** (`v0.9.5`, PADAM License 1.2).
+Official Windows Scoop bucket for **PADAM Studio** (`v0.9.6`, PADAM License 1.2).
 
 ## Install
 
